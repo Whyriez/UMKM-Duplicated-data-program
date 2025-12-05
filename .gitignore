@@ -1,0 +1,20 @@
+# --- Virtual Environment (WAJIB) ---
+venv/
+env/
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Excel Output (Hasil Generasi) ---
+# Supaya file hasil download tidak ikut ke-upload
+hasil_*.xlsx
+~$*.xlsx
+
+# --- System & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
